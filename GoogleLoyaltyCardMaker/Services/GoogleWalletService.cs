@@ -37,11 +37,7 @@ public class GoogleWalletService : IGoogleWalletService
     
     public void Authenticate(string privateKeyPath)
     {
-        if (string.IsNullOrWhiteSpace(privateKeyPath))
-        {
-            _logger.LogWarning("No key file path was specified. Please ensure the secret was set.");
-            return;
-        }
+        ArgumentException.ThrowIfNullOrWhiteSpace(privateKeyPath, nameof(privateKeyPath));
         
         ServiceAccountCredential? credentials = (ServiceAccountCredential)GoogleCredential
             .FromFile(privateKeyPath)
