@@ -2,6 +2,8 @@
 Microsoft Visual Studio Solution File, Format Version 12.00
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GoogleLoyaltyCardMaker", "GoogleLoyaltyCardMaker\GoogleLoyaltyCardMaker.csproj", "{4F49E5BA-223E-4BB0-993B-43558995944D}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LoyaltyCardTest", "LoyaltyCardTest\LoyaltyCardTest.csproj", "{3933C0C6-A9A8-4C22-8E69-C76FC559C897}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -12,5 +14,9 @@ Global
 		{4F49E5BA-223E-4BB0-993B-43558995944D}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{4F49E5BA-223E-4BB0-993B-43558995944D}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{4F49E5BA-223E-4BB0-993B-43558995944D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3933C0C6-A9A8-4C22-8E69-C76FC559C897}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3933C0C6-A9A8-4C22-8E69-C76FC559C897}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3933C0C6-A9A8-4C22-8E69-C76FC559C897}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3933C0C6-A9A8-4C22-8E69-C76FC559C897}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
