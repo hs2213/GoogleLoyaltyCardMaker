@@ -70,6 +70,14 @@ public interface IGoogleWalletService
         CancellationToken cancellationToken = default);
 
     /// <summary>
+    /// Expires an object with the given suffix.
+    /// </summary>
+    /// <param name="issuerId">ID of the issuer provided by Google</param>
+    /// <param name="objectSuffix">The unique name of the object to expire</param>
+    /// <param name="cancellationToken"></param>
+    Task ExpireObject(string issuerId, string objectSuffix, CancellationToken cancellationToken = default);
+    
+    /// <summary>
     /// Gets an existing loyalty class or object from Google wallet.
     /// </summary>
     /// <param name="issuerId">Issuer ID provided by google.</param>

@@ -257,6 +257,30 @@ public class GoogleWalletService : IGoogleWalletService
         await _service.Loyaltyobject.Update(loyaltyObject, objectId).ExecuteAsync(cancellationToken);
     }
     
+    public async Task ExpireObject(string issuerId, string objectSuffix, CancellationToken cancellationToken = default)
+    {
+        CheckAuthentication();
+        
+        string objectId = $"{issuerId}.{objectSuffix}";
+
+        LoyaltyObject? retrievedObject = await GetLoyaltyItem<LoyaltyObject>(issuerId, objectSuffix, cancellationToken);
+        
+        if (retrievedObject == null)
+        {
+            throw new ArgumentException($"Could not expire object as object does not exist: {issuerId}.{objectSuffix}", nameof(objectSuffix));
+        }
+        
+        // Patch the object, setting the pass as expired
+        LoyaltyObject patchBody = new LoyaltyObject
+        {
+            State = "EXPIRED"
+        };
+
+        await _service.Loyaltyobject
+            .Patch(patchBody, objectId)
+            .ExecuteAsync(cancellationToken);
+    }
+    
     public async Task<Uri> CreateLinkForObject(string issuerId, string classSuffix, string objectSuffix)
     {
         CheckAuthentication();
