@@ -17,7 +17,6 @@ public class GoogleWalletService : IGoogleWalletService
 {
     private readonly ILogger<GoogleWalletService> _logger;
 
-
     private bool _authenticated = false;
     
     /// <summary>
